@@ -1,0 +1,25 @@
+# SquaremapPulse configuration
+# Command feedback language: "en_US" (default) or "zh_CN"
+lang: "en_US"
+
+# Minimum interval before the same chunk is immediately re-submitted to Squaremap.
+# Edits arriving within this window are queued for a 2nd-stage confirmation flush so
+# fast brushes/pastes never drop their final state.
+debounce-ms: 400
+
+# How often (in ticks) the 2nd-stage deferred confirmation queue flushes into Squaremap.
+requeue-flush-ticks: 20
+
+# Also mark the chunk directly south (cx, cz + 1) so Squaremap height-shading does not leave
+# a 1-pixel horizontal seam along modified chunk boundaries.
+mark-south-neighbor: true
+
+# Chunk radius around an Axiom single-block edit target (for SetBlockPacketListener, which
+# bypasses WorldExtension.sendChunk). 1 = 3x3 chunks around target.
+axiom-single-block-chunk-radius: 1
+
+# Maximum chunks queued per /smpulse refresh <radius> (or /sqbridge refresh <radius>) invocation.
+max-manual-refresh-radius: 32
+
+# Print debug logs for hook registration and dirty marks.
+debug-log: false

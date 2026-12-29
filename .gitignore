@@ -1,0 +1,21 @@
+# Build outputs & binaries
+build/
+target/
+*.jar
+*.class
+
+# Logs, secrets & temporary files
+*.log
+.env
+.env.*
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+name: SquaremapPulse
+provides: [LiuhuiSquaremapBridge]
+version: '1.0.0'
+main: net.liuhui.sqbridge.LiuhuiSquaremapBridgePlugin
+api-version: '1.21'
+authors: [Liuhui Studio, MrGratitudeMC]
+website: https://github.com/LiuhuiStudio/SquaremapPulse
+description: Unofficial zero-lag Squaremap 1.3.12 dirty-chunk refresh bridge for FAWE, AxiomPaper, and bulk world editors
+softdepend:
+  - squaremap
+  - FastAsyncWorldEdit
+  - WorldEdit
+  - AxiomPaper
+  - LiuhuiInfra3D
+commands:
+  sqbridge:
+    description: Inspect or trigger SquaremapPulse dirty-chunk refresh status
+    usage: /<command> <status|reload|refresh [chunkRadius]>
+    aliases: [smpulse]
+permissions:
+  squaremappulse.admin:
+    description: Allows managing SquaremapPulse
+    default: op
+  liuhui.sqbridge.admin:
+    description: Legacy permission alias for managing SquaremapPulse
+    default: op
+    children:
+      squaremappulse.admin: true
+  liuhuisqbridge.admin:
+    description: Legacy permission alias for managing SquaremapPulse
+    default: op
+    children:
+      squaremappulse.admin: true
