@@ -98,7 +98,7 @@ PAPER_SERVER_DIR=/path/to/paper-1.21.11 python3 build.py
 
 SquaremapPulse is maintained by **[Liuhui Studio (MrGratitudeMC)](https://github.com/LiuhuiStudio)** and integrates directly with our 3D civil-engineering stack for Paper `1.21.11`:
 
-- **[ChunkSpan 3D (`LiuhuiInfra3D`)](https://mrgratitudemc.com/infra3d/)** — In-game 3D highway, multi-level interchange, pier-smart bridge, tunnel, and TrainCarts rail voxel builder for Paper `1.21.11`, paired with a `$0` MIT Fabric 3D Cockpit ([`LiuhuiInfra3D-Fabric`](https://github.com/LiuhuiStudio/LiuhuiInfra3D-Fabric)) and optional GPL-3.0-only FAWE/WorldGuard SPI adapter ([`LiuhuiInfra3D-WE-Bridge`](https://github.com/LiuhuiStudio/LiuhuiInfra3D-WE-Bridge)). When SquaremapPulse is installed alongside ChunkSpan 3D, newly generated highways, bridges, and interchanges refresh cleanly on your Squaremap web map automatically.
+- **[ChunkSpan 3D (`LiuhuiInfra3D`)](https://mrgratitudemc.com/chunkspan/)** — In-game 3D highway, multi-level interchange, pier-smart bridge, tunnel, and TrainCarts rail voxel builder for Paper `1.21.11`, paired with a `$0` MIT Fabric 3D Cockpit ([`LiuhuiInfra3D-Fabric`](https://github.com/LiuhuiStudio/LiuhuiInfra3D-Fabric)) and optional GPL-3.0-only FAWE/WorldGuard SPI adapter ([`LiuhuiInfra3D-WE-Bridge`](https://github.com/LiuhuiStudio/LiuhuiInfra3D-WE-Bridge)). When SquaremapPulse is installed alongside ChunkSpan 3D, newly generated highways, bridges, and interchanges refresh cleanly on your Squaremap web map automatically.
 
 ## License & Corresponding Source (GPL-3.0-only §6(d))
 
@@ -113,4 +113,4 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 
 ---
 
-*Built by [Liuhui Studio](https://github.com/LiuhuiStudio) · [Website](https://mrgratitudemc.com) · [Support](mailto:support@mrgratitudemc.com)*
+*Built by [Liuhui Studio](https://github.com/LiuhuiStudio) · [Website](https://mrgratitudemc.com) · [Wiki (EN)](https://mrgratitudemc.com/wiki/squaremappulse/) · [中文教程](https://mrgratitudemc.com/zh/wiki/squaremappulse/) · [Support](mailto:support@mrgratitudemc.com)*
